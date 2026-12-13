@@ -1,3 +1,9 @@
+providers:
+  yahoo:
+    exchange_suffixes:
+      NSE: NS
+      BSE: BO
+
 indexes:
   NIFTY_50:
     display_name: Nifty 50
@@ -40,5 +46,3 @@ indexes:
     country: IN
     symbols:
       - yahoo: "^BSESN"
-
-

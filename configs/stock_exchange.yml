@@ -1,10 +1,12 @@
 stock_exchange:
   NATIONAL_STOCK_EXCHANGE:
     abbrevation: NSE
+    synonyms: NSE, nse, national stock exchange
     country: IN
     valid: true
 
   BOMBAY_STOCK_EXCHANGE:
     abbrevation: BSE
+    synonyms:  bse, bombay stock exchange
     country: IN
     valid: true
